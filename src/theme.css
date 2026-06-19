@@ -1,0 +1,7 @@
+/* Spike: shared layout token shipped BY THE PACKAGE.
+   Uses a UNIQUE name (--spike-radius) that the consuming site does NOT already define,
+   so if the SpikeCard's rounded-[var(--spike-radius)] renders rounded, it PROVES the
+   site consumed this package theme.css (no collision masking the test). */
+@theme {
+  --spike-radius: 28px;
+}

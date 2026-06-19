@@ -1,0 +1,18 @@
+{
+  "name": "@moxi/family-ui-spike",
+  "version": "0.0.1",
+  "description": "THROWAWAY spike — proves Tailwind v4 @source + transpilePackages + git-dep renders a package component's styling in a consuming site (local + Vercel). Delete after review.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme.css": "./src/theme.css"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19"
+  }
+}
